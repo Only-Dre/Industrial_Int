@@ -1,0 +1,72 @@
+Simulação de Sensoriamento -> Broker {
+
+Nível de chão/base
+Python 
+}
+
+Publisher Python {
+
+Simula dados de sensores: contador + temperatura
+Conversão de dados para JSON
+Envio para broker MQTT
+
+Faz repetição a cada 2 segundos (2000ms)
+
+	broker {
+	
+	import paho.mqtt.client -> envio e recebimento de mensagens por protocolo MQTT
+	10.110.18.11 -> IP do Broker
+	1883 -> Porta padrão
+	topico = "aula/mqtt" -> topico onde os dados serão enviados (canal)
+	}
+}
+
+
+
+
+
+
+Controle e Supervisão -> Apresentando ao User os dados que acontecem {
+
+C#
+Nível Scada
+
+Interface que apresenta Cliente MQTT {
+	
+	public partial class Fomr1 : Form
+	private IMqttClient clienteMqtt;
+	
+	Quantia & Tipo:
+		TextBox - 3
+		Button - 2
+		Label - 2
+	
+	Name e Text:
+		txtBroker - Broker
+		txtPorta - Porta
+		txtTopico - Tópico
+		btnConectar - Conectar
+		btnDesconectar - Desconectar
+		lblContador - 0
+		lblTemperatura - 0
+	}
+}
+
+Library para MQTT {
+
+Tools -> Package Manager NuGet -> Package Control {
+
+	Install-Package MQTTnet -Version 4.3.7.1207
+	Install-Package Newtonsoft.Json
+	}
+
+Implementar a lógica no btnConectar
+
+private async void BtnConectar_Click(object sender, EventArgs e) -> Cria o cliente MQTT
+}
+
+Dados JSON (Vs Community) {
+
+public class DadosMqtt -> Conversão em JSON
+}
+

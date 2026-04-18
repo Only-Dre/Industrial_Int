@@ -1,0 +1,15 @@
+C:\Users\42599594847\IntIndustrial\InterfaceIntegracao\bin\Debug\InterfaceIntegracao.exe.config
+C:\Users\42599594847\IntIndustrial\InterfaceIntegracao\bin\Debug\InterfaceIntegracao.exe
+C:\Users\42599594847\IntIndustrial\InterfaceIntegracao\bin\Debug\InterfaceIntegracao.pdb
+C:\Users\42599594847\IntIndustrial\InterfaceIntegracao\bin\Debug\MQTTnet.dll
+C:\Users\42599594847\IntIndustrial\InterfaceIntegracao\bin\Debug\Newtonsoft.Json.dll
+C:\Users\42599594847\IntIndustrial\InterfaceIntegracao\bin\Debug\MQTTnet.xml
+C:\Users\42599594847\IntIndustrial\InterfaceIntegracao\bin\Debug\Newtonsoft.Json.xml
+C:\Users\42599594847\IntIndustrial\InterfaceIntegracao\obj\Debug\InterfaceIntegracao.csproj.AssemblyReference.cache
+C:\Users\42599594847\IntIndustrial\InterfaceIntegracao\obj\Debug\InterfaceIntegracao.Form1.resources
+C:\Users\42599594847\IntIndustrial\InterfaceIntegracao\obj\Debug\InterfaceIntegracao.Properties.Resources.resources
+C:\Users\42599594847\IntIndustrial\InterfaceIntegracao\obj\Debug\InterfaceIntegracao.csproj.GenerateResource.cache
+C:\Users\42599594847\IntIndustrial\InterfaceIntegracao\obj\Debug\InterfaceIntegracao.csproj.CoreCompileInputs.cache
+C:\Users\42599594847\IntIndustrial\InterfaceIntegracao\obj\Debug\Interfac.21F1C773.Up2Date
+C:\Users\42599594847\IntIndustrial\InterfaceIntegracao\obj\Debug\InterfaceIntegracao.exe
+C:\Users\42599594847\IntIndustrial\InterfaceIntegracao\obj\Debug\InterfaceIntegracao.pdb
